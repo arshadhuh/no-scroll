@@ -108,3 +108,7 @@ docs/screenshots/ README screenshots
 Only the `storage` permission is requested. No data is collected or sent, no
 network requests are made, and the content script is limited to `youtube.com`
 pages; the lock itself activates only on `/shorts`.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
